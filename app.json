@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "GZCLP Tracker",
+    "slug": "gzclp-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.gzclptracker"
+    },
+    "plugins": [
+      "@react-native-async-storage/async-storage"
+    ]
+  }
+}
